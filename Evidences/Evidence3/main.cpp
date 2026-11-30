@@ -7,6 +7,7 @@
 
 #include <chrono>
 #include <cmath>
+#include <cstdint>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
@@ -14,20 +15,27 @@
 #include <string>
 #include <vector>
 
-struct RegistroAscending {
-    bool operator()(const Registro& a, const Registro& b) const {
-        if (a.ipNumber != b.ipNumber) return a.ipNumber < b.ipNumber;
-        if (a.dateKey != b.dateKey) return a.dateKey < b.dateKey;
-        if (a.timeKey != b.timeKey) return a.timeKey < b.timeKey;
-        return a.message < b.message;
+
+struct IPCount {
+    std::uint32_t ip;
+    unsigned long long count;
+};
+
+struct CountDescending {
+    bool operator()(const IPCount& a, const IPCount& b) const {
+        if (a.count != b.count) return a.count > b.count;
+        return a.ip < b.ip;
     }
 };
 
-struct RegistroDescending {
-    bool operator()(const Registro& a, const Registro& b) const {
-        return RegistroAscending()(b, a);
-    }
-};
+std::string ipText(std::uint32_t ip) {
+    std::ostringstream out;
+    out << ((ip >> 24) & 255) << '.'
+        << ((ip >> 16) & 255) << '.'
+        << ((ip >> 8) & 255) << '.'
+        << (ip & 255);
+    return out.str();
+}
 
 bool readInteger(const std::string& prompt, int& number) {
     while (true) {
@@ -145,6 +153,99 @@ void runHeapSort(
               << ".\n";
 }
 
+void showTopTen(const BST<std::uint32_t>& tree) {
+    Heap<IPCount, CountDescending> heap;
+
+    tree.inorder([&heap](std::uint32_t ip, unsigned long long count) {
+        heap.push(IPCount{ip, count});
+    });
+
+    if (heap.empty()) {
+        std::cout << "No hay IPs validas.\n";
+        return;
+    }
+
+    std::vector<IPCount> top;
+    const std::size_t limit = heap.size() < 10 ? heap.size() : 10;
+
+    for (std::size_t i = 0; i < limit; ++i) {
+        top.push_back(heap.pop());
+    }
+
+    std::cout << "\nLugar  IP               Incidentes\n";
+
+    for (std::size_t i = 0; i < top.size(); ++i) {
+        std::cout << std::setw(5) << (i + 1) << "  "
+                  << std::setw(15) << ipText(top[i].ip) << "  "
+                  << top[i].count << '\n';
+    }
+
+    if (top.size() == 10) {
+        const unsigned long long cutoff = top[9].count;
+        std::size_t totalAtCutoff = 0;
+        std::size_t displayedAtCutoff = 0;
+
+        tree.inorder([&](std::uint32_t, unsigned long long count) {
+            if (count == cutoff) ++totalAtCutoff;
+        });
+
+        for (std::size_t i = 0; i < top.size(); ++i) {
+            if (top[i].count == cutoff) ++displayedAtCutoff;
+        }
+
+        if (totalAtCutoff > displayedAtCutoff) {
+            std::cout << "Hay "
+                      << (totalAtCutoff - displayedAtCutoff)
+                      << " IP(s) mas con " << cutoff
+                      << " registros fuera del top 10.\n";
+        }
+    }
+
+    std::cout << "Comparaciones del heap Top 10: "
+              << heap.comparisonCount() << '\n';
+}
+
+void searchIP(const BST<std::uint32_t>& tree) {
+    while (true) {
+        std::cout << "IP a buscar (IPv4): ";
+        std::string text;
+        if (!std::getline(std::cin, text)) return;
+
+        std::uint32_t numericIP = 0;
+        if (!parseIPv4(text, numericIP)) {
+            std::cout << "IP invalida. Ejemplo: 10.14.14.131\n";
+            continue;
+        }
+
+        std::size_t comparisons = 0;
+        const unsigned long long count =
+            tree.search(numericIP, comparisons);
+
+        if (count == 0) {
+            std::cout << "No hay registros para " << text << ".\n";
+        } else {
+            std::cout << text << " aparece " << count
+                      << " vez/veces.\n";
+        }
+
+        std::size_t logCeil = 0;
+        std::size_t capacity = 1;
+
+        while (capacity < tree.size()) {
+            capacity *= 2;
+            ++logCeil;
+        }
+
+        std::cout << "Comparaciones de la busqueda: "
+                  << comparisons << '\n'
+                  << "Altura actual del BST: " << tree.height()
+                  << " niveles; ceil(log2(n)) = " << logCeil
+                  << " para n = " << tree.size()
+                  << " IPs distintas.\n";
+        return;
+    }
+}
+
 int main(int argc, char* argv[]) {
     const std::string filename =
         argc > 1 ? argv[1] : "log608-3.json";
@@ -176,6 +277,8 @@ int main(int argc, char* argv[]) {
         std::cout << "\nANALISIS DE BITACORA SOC\n"
                   << "1. Ordenar de mayor a menor (MaxHeap)\n"
                   << "2. Ordenar de menor a mayor (MinHeap)\n"
+                  << "3. Top 10 IPs con mas incidentes\n"
+                  << "4. Buscar cantidad de registros por IP (BST)\n"
                   << "5. Salir\n";
 
         if (!readInteger("Opcion: ", option)) break;
@@ -192,10 +295,14 @@ int main(int argc, char* argv[]) {
                 "output608-2.out",
                 RegistroAscending()
             );
+        } else if (option == 3) {
+            showTopTen(ipTree);
+        } else if (option == 4) {
+            searchIP(ipTree);
         } else if (option == 5) {
             break;
         } else {
-            std::cout << "Opcion invalida. Elige 1, 2 o 5.\n";
+            std::cout << "Opcion invalida. Elige 1-5.\n";
         }
     }
 
