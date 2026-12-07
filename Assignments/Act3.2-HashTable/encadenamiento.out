@@ -1,0 +1,159 @@
+Encadenamiento
+
+1. Carga inicial (m=31)
+[0] -
+[1] -
+[2] -
+[3] -
+[4] A99000023
+[5] A99000024
+[6] A99000025
+[7] A99000026
+[8] A99000027
+[9] A99000028
+[10] A99000029
+[11] A99000030
+[12] A99000000
+[13] A99000001
+[14] A99000002
+[15] A99000003
+[16] A99000004
+[17] A99000005
+[18] A99000006
+[19] A99000007
+[20] A99000008
+[21] A99000009
+[22] A99000010
+[23] A99000011
+[24] A99000012
+[25] A99000013
+[26] A99000014
+[27] A99000015
+[28] -
+[29] A99000017 -> A99000048 -> A99000079 -> A99000110
+[30] -
+m=31 n=28 carga=0.903 vacias=6 colisiones=3 lista_mayor=4 alcanzables=28 promedio_exitoso=1.214
+
+2. Bajas
+A01287161 no encontrada | comparaciones=1
+A01287044 no encontrada | comparaciones=1
+A00844802 no encontrada | comparaciones=1
+[0] -
+[1] -
+[2] -
+[3] -
+[4] A99000023
+[5] A99000024
+[6] A99000025
+[7] A99000026
+[8] A99000027
+[9] A99000028
+[10] A99000029
+[11] A99000030
+[12] A99000000
+[13] A99000001
+[14] A99000002
+[15] A99000003
+[16] A99000004
+[17] A99000005
+[18] A99000006
+[19] A99000007
+[20] A99000008
+[21] A99000009
+[22] A99000010
+[23] A99000011
+[24] A99000012
+[25] A99000013
+[26] A99000014
+[27] A99000015
+[28] -
+[29] A99000017 -> A99000048 -> A99000079 -> A99000110
+[30] -
+m=31 n=28 carga=0.903 vacias=6 colisiones=3 lista_mayor=4 alcanzables=28 promedio_exitoso=1.214
+
+3. Busquedas
+A01724225 no encontrada | casilla=-1 | comparaciones=1
+A00846007 no encontrada | casilla=-1 | comparaciones=1
+A00844457 no encontrada | casilla=-1 | comparaciones=1
+A00845422 no encontrada | casilla=-1 | comparaciones=1
+A00843645 no encontrada | casilla=-1 | comparaciones=1
+A01287161 no encontrada | casilla=-1 | comparaciones=1
+
+4. Altas
+A00846007 insertada | casilla=17 | comparaciones=1
+A01700026 insertada | casilla=17 | comparaciones=2
+A01287161 insertada | casilla=10 | comparaciones=1
+A01700009 insertada | casilla=0 | comparaciones=0
+
+5. Estadisticas despues de altas
+m=31 n=32 carga=1.032 vacias=5 colisiones=6 lista_mayor=4 alcanzables=32 promedio_exitoso=1.312
+
+6. Rehash (m=67)
+[0] A99000004
+[1] A99000005
+[2] A99000006
+[3] A99000007
+[4] A99000008
+[5] A99000009
+[6] A99000010
+[7] A99000011
+[8] A99000012 -> A99000079
+[9] A99000013
+[10] A99000014
+[11] A99000015
+[12] -
+[13] A99000017
+[14] -
+[15] -
+[16] -
+[17] -
+[18] A01700009
+[19] A99000023
+[20] A99000024
+[21] A99000025
+[22] A99000026
+[23] A99000027
+[24] A99000028 -> A01287161
+[25] A99000029
+[26] A99000030
+[27] -
+[28] -
+[29] -
+[30] -
+[31] -
+[32] -
+[33] -
+[34] -
+[35] A01700026
+[36] -
+[37] -
+[38] -
+[39] A99000110
+[40] -
+[41] -
+[42] -
+[43] -
+[44] A99000048
+[45] -
+[46] -
+[47] -
+[48] -
+[49] -
+[50] -
+[51] -
+[52] -
+[53] -
+[54] -
+[55] -
+[56] -
+[57] -
+[58] -
+[59] -
+[60] -
+[61] -
+[62] -
+[63] A99000000
+[64] A99000001
+[65] A99000002 -> A00846007
+[66] A99000003
+m=67 n=32 carga=0.478 vacias=38 colisiones=3 lista_mayor=2 alcanzables=32 promedio_exitoso=1.094

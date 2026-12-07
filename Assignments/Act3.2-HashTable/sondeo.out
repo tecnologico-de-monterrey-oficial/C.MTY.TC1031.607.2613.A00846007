@@ -1,0 +1,319 @@
+Sondeo lineal con lapidas
+
+1. Carga inicial (m=31)
+[0] A99000079 (h=29)
+[1] A99000110 (h=29)
+[2] VACIA
+[3] VACIA
+[4] A99000023 (h=4)
+[5] A99000024 (h=5)
+[6] A99000025 (h=6)
+[7] A99000026 (h=7)
+[8] A99000027 (h=8)
+[9] A99000028 (h=9)
+[10] A99000029 (h=10)
+[11] A99000030 (h=11)
+[12] A99000000 (h=12)
+[13] A99000001 (h=13)
+[14] A99000002 (h=14)
+[15] A99000003 (h=15)
+[16] A99000004 (h=16)
+[17] A99000005 (h=17)
+[18] A99000006 (h=18)
+[19] A99000007 (h=19)
+[20] A99000008 (h=20)
+[21] A99000009 (h=21)
+[22] A99000010 (h=22)
+[23] A99000011 (h=23)
+[24] A99000012 (h=24)
+[25] A99000013 (h=25)
+[26] A99000014 (h=26)
+[27] A99000015 (h=27)
+[28] VACIA
+[29] A99000017 (h=29)
+[30] A99000048 (h=29)
+m=31 n=28 carga=0.903 vacias=3 colisiones=3 bloque_lineal=24 bloque_circular=24 lapidas=0 alcanzables=28 promedio_exitoso=1.214
+
+2. Bajas
+A01287161 no encontrada | sondeos=19
+A01287044 no encontrada | sondeos=12
+A00844802 no encontrada | sondeos=8
+[0] A99000079 (h=29)
+[1] A99000110 (h=29)
+[2] VACIA
+[3] VACIA
+[4] A99000023 (h=4)
+[5] A99000024 (h=5)
+[6] A99000025 (h=6)
+[7] A99000026 (h=7)
+[8] A99000027 (h=8)
+[9] A99000028 (h=9)
+[10] A99000029 (h=10)
+[11] A99000030 (h=11)
+[12] A99000000 (h=12)
+[13] A99000001 (h=13)
+[14] A99000002 (h=14)
+[15] A99000003 (h=15)
+[16] A99000004 (h=16)
+[17] A99000005 (h=17)
+[18] A99000006 (h=18)
+[19] A99000007 (h=19)
+[20] A99000008 (h=20)
+[21] A99000009 (h=21)
+[22] A99000010 (h=22)
+[23] A99000011 (h=23)
+[24] A99000012 (h=24)
+[25] A99000013 (h=25)
+[26] A99000014 (h=26)
+[27] A99000015 (h=27)
+[28] VACIA
+[29] A99000017 (h=29)
+[30] A99000048 (h=29)
+m=31 n=28 carga=0.903 vacias=3 colisiones=3 bloque_lineal=24 bloque_circular=24 lapidas=0 alcanzables=28 promedio_exitoso=1.214
+
+3. Busquedas
+A01724225 no encontrada | casilla=-1 | sondeos=24
+A00846007 no encontrada | casilla=-1 | sondeos=12
+A00844457 no encontrada | casilla=-1 | sondeos=12
+A00845422 no encontrada | casilla=-1 | sondeos=8
+A00843645 no encontrada | casilla=-1 | sondeos=18
+A01287161 no encontrada | casilla=-1 | sondeos=19
+
+4. Altas
+A00846007 insertada | casilla=28 | sondeos=12
+A01700026 insertada | casilla=2 | sondeos=17
+A01287161 insertada | casilla=3 | sondeos=25
+A01700009 rechazada | casilla=-1 | sondeos=31
+
+5. Estadisticas despues de altas
+m=31 n=31 carga=1.000 vacias=0 colisiones=6 bloque_lineal=31 bloque_circular=31 lapidas=0 alcanzables=31 promedio_exitoso=2.839
+
+6. Rehash (m=67)
+[0] A99000004 (h=0)
+[1] A99000005 (h=1)
+[2] A99000006 (h=2)
+[3] A99000007 (h=3)
+[4] A99000008 (h=4)
+[5] A99000009 (h=5)
+[6] A99000010 (h=6)
+[7] A99000011 (h=7)
+[8] A99000079 (h=8)
+[9] A99000012 (h=8)
+[10] A99000013 (h=9)
+[11] A99000014 (h=10)
+[12] A99000015 (h=11)
+[13] A00846007 (h=65)
+[14] A99000017 (h=13)
+[15] VACIA
+[16] VACIA
+[17] VACIA
+[18] VACIA
+[19] A99000023 (h=19)
+[20] A99000024 (h=20)
+[21] A99000025 (h=21)
+[22] A99000026 (h=22)
+[23] A99000027 (h=23)
+[24] A01287161 (h=24)
+[25] A99000028 (h=24)
+[26] A99000029 (h=25)
+[27] A99000030 (h=26)
+[28] VACIA
+[29] VACIA
+[30] VACIA
+[31] VACIA
+[32] VACIA
+[33] VACIA
+[34] VACIA
+[35] A01700026 (h=35)
+[36] VACIA
+[37] VACIA
+[38] VACIA
+[39] A99000110 (h=39)
+[40] VACIA
+[41] VACIA
+[42] VACIA
+[43] VACIA
+[44] A99000048 (h=44)
+[45] VACIA
+[46] VACIA
+[47] VACIA
+[48] VACIA
+[49] VACIA
+[50] VACIA
+[51] VACIA
+[52] VACIA
+[53] VACIA
+[54] VACIA
+[55] VACIA
+[56] VACIA
+[57] VACIA
+[58] VACIA
+[59] VACIA
+[60] VACIA
+[61] VACIA
+[62] VACIA
+[63] A99000000 (h=63)
+[64] A99000001 (h=64)
+[65] A99000002 (h=65)
+[66] A99000003 (h=66)
+m=67 n=31 carga=0.463 vacias=36 colisiones=9 bloque_lineal=15 bloque_circular=19 lapidas=0 alcanzables=31 promedio_exitoso=1.742
+
+Sondeo lineal sin lapidas
+
+1. Carga inicial (m=31)
+[0] A99000079 (h=29)
+[1] A99000110 (h=29)
+[2] VACIA
+[3] VACIA
+[4] A99000023 (h=4)
+[5] A99000024 (h=5)
+[6] A99000025 (h=6)
+[7] A99000026 (h=7)
+[8] A99000027 (h=8)
+[9] A99000028 (h=9)
+[10] A99000029 (h=10)
+[11] A99000030 (h=11)
+[12] A99000000 (h=12)
+[13] A99000001 (h=13)
+[14] A99000002 (h=14)
+[15] A99000003 (h=15)
+[16] A99000004 (h=16)
+[17] A99000005 (h=17)
+[18] A99000006 (h=18)
+[19] A99000007 (h=19)
+[20] A99000008 (h=20)
+[21] A99000009 (h=21)
+[22] A99000010 (h=22)
+[23] A99000011 (h=23)
+[24] A99000012 (h=24)
+[25] A99000013 (h=25)
+[26] A99000014 (h=26)
+[27] A99000015 (h=27)
+[28] VACIA
+[29] A99000017 (h=29)
+[30] A99000048 (h=29)
+m=31 n=28 carga=0.903 vacias=3 colisiones=3 bloque_lineal=24 bloque_circular=24 lapidas=0 alcanzables=28 promedio_exitoso=1.214
+
+2. Bajas
+A01287161 no encontrada | sondeos=19
+A01287044 no encontrada | sondeos=12
+A00844802 no encontrada | sondeos=8
+[0] A99000079 (h=29)
+[1] A99000110 (h=29)
+[2] VACIA
+[3] VACIA
+[4] A99000023 (h=4)
+[5] A99000024 (h=5)
+[6] A99000025 (h=6)
+[7] A99000026 (h=7)
+[8] A99000027 (h=8)
+[9] A99000028 (h=9)
+[10] A99000029 (h=10)
+[11] A99000030 (h=11)
+[12] A99000000 (h=12)
+[13] A99000001 (h=13)
+[14] A99000002 (h=14)
+[15] A99000003 (h=15)
+[16] A99000004 (h=16)
+[17] A99000005 (h=17)
+[18] A99000006 (h=18)
+[19] A99000007 (h=19)
+[20] A99000008 (h=20)
+[21] A99000009 (h=21)
+[22] A99000010 (h=22)
+[23] A99000011 (h=23)
+[24] A99000012 (h=24)
+[25] A99000013 (h=25)
+[26] A99000014 (h=26)
+[27] A99000015 (h=27)
+[28] VACIA
+[29] A99000017 (h=29)
+[30] A99000048 (h=29)
+m=31 n=28 carga=0.903 vacias=3 colisiones=3 bloque_lineal=24 bloque_circular=24 lapidas=0 alcanzables=28 promedio_exitoso=1.214
+
+3. Busquedas
+A01724225 no encontrada | casilla=-1 | sondeos=24
+A00846007 no encontrada | casilla=-1 | sondeos=12
+A00844457 no encontrada | casilla=-1 | sondeos=12
+A00845422 no encontrada | casilla=-1 | sondeos=8
+A00843645 no encontrada | casilla=-1 | sondeos=18
+A01287161 no encontrada | casilla=-1 | sondeos=19
+
+4. Altas
+A00846007 insertada | casilla=28 | sondeos=12
+A01700026 insertada | casilla=2 | sondeos=17
+A01287161 insertada | casilla=3 | sondeos=25
+A01700009 rechazada | casilla=-1 | sondeos=31
+
+5. Estadisticas despues de altas
+m=31 n=31 carga=1.000 vacias=0 colisiones=6 bloque_lineal=31 bloque_circular=31 lapidas=0 alcanzables=31 promedio_exitoso=2.839
+
+6. Rehash (m=67)
+[0] A99000004 (h=0)
+[1] A99000005 (h=1)
+[2] A99000006 (h=2)
+[3] A99000007 (h=3)
+[4] A99000008 (h=4)
+[5] A99000009 (h=5)
+[6] A99000010 (h=6)
+[7] A99000011 (h=7)
+[8] A99000079 (h=8)
+[9] A99000012 (h=8)
+[10] A99000013 (h=9)
+[11] A99000014 (h=10)
+[12] A99000015 (h=11)
+[13] A00846007 (h=65)
+[14] A99000017 (h=13)
+[15] VACIA
+[16] VACIA
+[17] VACIA
+[18] VACIA
+[19] A99000023 (h=19)
+[20] A99000024 (h=20)
+[21] A99000025 (h=21)
+[22] A99000026 (h=22)
+[23] A99000027 (h=23)
+[24] A01287161 (h=24)
+[25] A99000028 (h=24)
+[26] A99000029 (h=25)
+[27] A99000030 (h=26)
+[28] VACIA
+[29] VACIA
+[30] VACIA
+[31] VACIA
+[32] VACIA
+[33] VACIA
+[34] VACIA
+[35] A01700026 (h=35)
+[36] VACIA
+[37] VACIA
+[38] VACIA
+[39] A99000110 (h=39)
+[40] VACIA
+[41] VACIA
+[42] VACIA
+[43] VACIA
+[44] A99000048 (h=44)
+[45] VACIA
+[46] VACIA
+[47] VACIA
+[48] VACIA
+[49] VACIA
+[50] VACIA
+[51] VACIA
+[52] VACIA
+[53] VACIA
+[54] VACIA
+[55] VACIA
+[56] VACIA
+[57] VACIA
+[58] VACIA
+[59] VACIA
+[60] VACIA
+[61] VACIA
+[62] VACIA
+[63] A99000000 (h=63)
+[64] A99000001 (h=64)
+[65] A99000002 (h=65)
+[66] A99000003 (h=66)
+m=67 n=31 carga=0.463 vacias=36 colisiones=9 bloque_lineal=15 bloque_circular=19 lapidas=0 alcanzables=31 promedio_exitoso=1.742
